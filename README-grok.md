@@ -15,6 +15,14 @@ Intended future location, after approval:
 This site is separate from the main blog at https://makerlypaperco.github.io (Jekyll). The two blogs can share the same Gumroad shop. Articles here should not copy posts on the main blog.
 
 
+
+## AI search update (5 December 2026, Asia/Saigon)
+
+Owner approved two changes for AI search (GEO/AEO):
+
+- `robots.txt` now names Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, GPTBot, Claude-SearchBot, Claude-User, ClaudeBot, PerplexityBot, and Perplexity-User, and still points at `sitemap.xml`.
+- Both guides were rewritten answer-first, with question-style H2s, a visible FAQ, and a "who it's for" section. JSON-LD now uses Article, FAQPage, and Product (live listing prices only; no ratings). Organization and WebSite stay on the home page.
+
 ## QA score (final pass, 22 November 2026, Asia/Saigon)
 
 **99 / 100** (was 97 / 100 before this pass).

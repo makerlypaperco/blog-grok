@@ -210,14 +210,23 @@ img { max-width: 100%; height: auto; }
   font-size: 15px;
   color: var(--muted);
 }
-.faq details {
+.faq details,
+.faq .faq-item {
   background: var(--white);
   border: 1px solid var(--line);
   border-radius: 10px;
   padding: 10px 16px;
   margin: 0 0 10px;
 }
-.faq summary { cursor: pointer; font-weight: 700; color: var(--navy); }
+.faq summary,
+.faq h3 {
+  cursor: default;
+  font-weight: 700;
+  color: var(--navy);
+  font-size: 18px;
+  margin: 0;
+}
+.faq summary { cursor: pointer; }
 .faq p { margin: 8px 0 4px; }
 
 .site-footer {

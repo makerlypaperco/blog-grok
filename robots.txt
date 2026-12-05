@@ -1,3 +1,38 @@
+# Makerly Paper Co. guide site (blog-grok)
+# Explicit allows for major search and AI-search crawlers.
+# Bot names from official docs read 5 December 2026:
+# Google, Microsoft/Bing, OpenAI, Anthropic, and Perplexity.
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
 User-agent: *
 Allow: /
 
